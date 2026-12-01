@@ -1,0 +1,12 @@
+# IPsec 적용 구성에서 추가로 필요한 Ubuntu 패키지
+# 설치: sudo apt-get install -y $(grep -v '^#' tools/requirements-ipsec.txt)
+#
+# tools/portran-seg.sh 와 tools/check-visibility.sh 가 씀
+nftables
+ethtool
+tcpdump
+# 인증서와 CSR 을 손으로 만들 때 씀 (docs/IPSEC.md 4.3)
+openssl
+#
+# IKE 데몬은 이 목록에 없음. IKEv2 구현은 운영자가 고르므로(docs/IPSEC.md 3.1)
+#   고른 구현의 패키지를 따로 설치할 것. 지켜야 할 조건은 docs/IPSEC.md 5절임.
