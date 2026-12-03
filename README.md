@@ -10,7 +10,11 @@
 <br />
 <div align="center">
   <a href="https://github.com/portranproject/main">
-    <img src="images/portran-logo-dark.png" alt="PortRAN" width="420">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="images/portran-logo-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="images/portran-logo-light.png">
+      <img src="images/portran-logo-light.png" alt="PortRAN" width="420">
+    </picture>
   </a>
 
 <h3 align="center">PortRAN</h3>
